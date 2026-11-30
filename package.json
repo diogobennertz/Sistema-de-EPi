@@ -1,0 +1,17 @@
+{
+  "name": "sistema-de-epi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema de controle de EPI - API serverless (Vercel) + Postgres",
+  "scripts": {
+    "dev": "node scripts/dev.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "pg": "^8.13.1"
+  }
+}
