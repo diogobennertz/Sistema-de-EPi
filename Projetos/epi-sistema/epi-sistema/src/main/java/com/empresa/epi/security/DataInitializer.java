@@ -19,10 +19,12 @@ public class DataInitializer {
                 Usuario admin = new Usuario();
                 admin.setNome("Administrador");
                 admin.setEmail("admin@epi.local");
-                admin.setSenha(encoder.encode("admin123"));
+                String senha = System.getenv().getOrDefault("ADMIN_SENHA", "admin123");
+                admin.setSenha(encoder.encode(senha));
                 admin.setPerfil(Perfil.ADMIN);
                 repo.save(admin);
-                System.out.println(">>> Usuário inicial criado: admin@epi.local / admin123");
+                System.out.println(">>> Usuário inicial criado: admin@epi.local"
+                        + (System.getenv("ADMIN_SENHA") == null ? " / admin123" : " (senha definida em ADMIN_SENHA)"));
             }
         };
     }
