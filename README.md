@@ -1,19 +1,6 @@
 # Sistema de EPi - Feito Por Diogo Faqueti Bennertz, Patrick Leonardo Ruchinski e Eduardo Henrique Scheidt.
 [![Download](https://img.shields.io/badge/Download-Windows-blue?style=for-the-badge)](https://github.com/diogobennertz/Sistema-de-EPi/releases/latest)
 
-## Publicar na Vercel
-
-A versão web usa a tela em `Projetos/epi-sistema/epi-sistema/src/main/resources/static/index.html`
-e uma API em Node.js (`api/` e `lib/`) com banco **Postgres**. A versão Java/MySQL continua no repositório para uso local.
-
-1. Na Vercel: **Add New → Project** e importe este repositório (não precisa mudar nenhuma configuração).
-2. No projeto: **Storage → Create Database → Neon (Postgres)** e conecte ao projeto. Isso cria a variável `DATABASE_URL`.
-3. Em **Settings → Environment Variables**, crie `ADMIN_SENHA` com a senha do primeiro administrador.
-4. Faça um **Redeploy**. As tabelas são criadas sozinhas no primeiro acesso.
-5. Entre com `admin@epi.local` e a senha definida em `ADMIN_SENHA`.
-
-Para testar localmente: `npm install` e `DATABASE_URL=postgres://... npm run dev` (abre em http://localhost:3000).
-
 
 <img width="1241" height="1754" alt="01_regras_de_negocio-1" src="https://github.com/user-attachments/assets/d209e34b-9897-498a-bf4b-eac86755d1ef" />
 <img width="1241" height="1754" alt="01_regras_de_negocio-2" src="https://github.com/user-attachments/assets/38bb7d16-9454-4ff7-ac8e-c27aaf3aaee7" />
